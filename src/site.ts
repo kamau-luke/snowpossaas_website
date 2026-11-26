@@ -71,6 +71,7 @@ export const PLANS = [
       'Waiters, tabs and staff bills',
       'A connected M-Pesa till: payments appear on their own',
       'Stores and transfers between outlets',
+      'Happy hours: prices that switch on and off by themselves',
     ],
   },
 ] as const;
